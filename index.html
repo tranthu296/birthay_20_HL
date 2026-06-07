@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Huỳnh Linh</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="screen-1" class="screen active">
+        <div class="floating-decor balloon">🎈</div>
+        <div class="floating-decor star">✨</div>
+        <div class="floating-decor heart">💖</div>
+        <div class="floating-decor cloud">☁️</div>
+
+        <div class="content-box">
+            <h1 class="surprise-text">🎂 Có một điều bất ngờ dành cho mày 🎂</h1>
+            <button id="startBtn" class="btn-3d btn-yellow">BẮT ĐẦU</button>
+        </div>
+    </div>
+
+    <div id="screen-2" class="screen hidden">
+        <div class="content-box">
+            <h1>Mày có phải Huỳnh Linh không? 👀</h1>
+            <div class="btn-group">
+                <button id="yesBtn" class="btn-3d btn-blue">Phải</button>
+                <button id="noBtn" class="btn-3d btn-pink">Không</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="screen-no" class="screen hidden screen-cuc">
+        <div class="content-box box-cuc">
+            <h1 class="text-cuc">KHÔNG PHẢI THÌ CÚC!!! 🙄</h1>
+            <button id="backBtn" class="btn-3d btn-yellow">Tao bấm nhầm, cho bấm lại</button>
+        </div>
+    </div>
+
+    <div id="screen-3" class="screen hidden scrollable">
+        <div id="fireworks-container"></div>
+
+        <div class="birthday-content">
+            <h1 class="birthday-text">🎉 Chúc mừng sinh nhật Huỳnh Linh 🎉</h1>
+            
+            <div class="image-gallery">
+                <div class="polaroid p-1">
+                    <img src="images/download.jpg" alt="Ảnh 1">
+                </div>
+                <div class="polaroid p-2">
+                    <img src="images/download (1).jpg" alt="Ảnh 2">
+                </div>
+                <div class="polaroid p-3">
+                    <img src="images/download (2).jpg" alt="Ảnh 3">
+                </div>
+                <div class="polaroid p-4">
+                    <img src="images/download (3).jpg" alt="Ảnh 4">
+                </div>
+                <div class="polaroid p-5">
+                    <img src="images/download (4).jpg" alt="Ảnh 5">
+                </div>
+            </div>
+
+            <div class="letter-section">
+                <h2>Hello Chí Dũng,</h2>
+                <div class="letter-content">
+                    <p>Hôm nay lại là một ngày đặc biệt.</p>
+                    <p>Vậy là từ giờ mày với con Thư chính thức hơn tao một tuổi rồi đó. Tao chúc mày tuổi mới có nhiều sức khỏe. Bây giờ lớn rồi 
+                        nên tao thấy sức khỏe là quan trọng thiệt, nhớ giữ gìn cho kĩ nha, đừng làm việc quá sức cũng đừng ôm đồm quá nhiều việc cùng lúc nữa.</p>
+                    <p>Dĩ nhiên tao luôn mong mày sẽ hạnh phúc, nếu mày đang phân vân điều gì đó thì hãy cứ làm nếu mày thấy nó đúng vì tao tin tưởng vào quyết định
+                        và con người của mày và tao cũng tin là mày sẽ có thể làm tốt được điều đó.
+                    </p>
+                    <p> Năm nay tao chúc mày sinh nhật kiểu này, thấy dữ không há há. Tao luôn muốn làm gì đó cho mày hơn nữa vì sinh nhật của mày
+                        năm nào cũng ngay lúc tao thi, bận thiệt bận nên không có nhiều thời gian chuẩn bị như sinh nhật con Thư được, cảm ơn mày vì đã luôn
+                        thông cảm cho tao nha. 
+                    </p>
+                    <p>Tới thời điểm hiện tại thì tao rất biết ơn vì tụi bây vẫn còn ở đây, bên tao những lúc tao cần. Cảm ơn tụi bây nhiều lắm.</p>
+                    <p>Chúc Huỳnh Linh sinh nhật vui vẻ nha! Yeuuuuuuuuu <3</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/fireworks-js@2/dist/index.umd.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,176 @@
+/* Đã thêm font 'Baloo 2' siêu dễ thương dành riêng cho tiếng Việt */
+@import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@600;800&display=swap');
+
+:root {
+    --pastel-pink: #ffd1dc;
+    --pastel-blue: #aec6cf;
+    --pastel-yellow: #fffacd;
+    --text-color: #5a4b5e;
+    --shadow-color: rgba(0, 0, 0, 0.15);
+}
+
+* { 
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; 
+    font-family: 'Nunito', sans-serif; /* Font mặc định cho các chữ phụ */
+}
+
+body {
+    background: linear-gradient(135deg, var(--pastel-pink), var(--pastel-blue), var(--pastel-yellow));
+    background-size: 300% 300%;
+    animation: gradientBG 10s ease infinite;
+    color: var(--text-color);
+    overflow: hidden; 
+}
+
+@keyframes gradientBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.screen {
+    position: fixed; top: 0; left: 0; width: 100%; height: 100vh;
+    display: flex; flex-direction: column; justify-content: center; align-items: center;
+    transition: opacity 0.5s ease, transform 0.5s ease;
+    z-index: 1;
+}
+
+.hidden { opacity: 0; visibility: hidden; transform: scale(0.95); }
+.active { opacity: 1; visibility: visible; transform: scale(1); z-index: 10; }
+
+.content-box {
+    display: flex;              /* Đã thêm flex để ép căn giữa tuyệt đối */
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.7);
+    padding: 50px 30px; 
+    border-radius: 40px;
+    box-shadow: 0 15px 35px var(--shadow-color);
+    backdrop-filter: blur(10px); 
+    max-width: 90%; 
+    z-index: 5;
+}
+
+/* TRANG 1: CĂN GIỮA TUYỆT ĐỐI KHÔNG BỊ LỆCH */
+.surprise-text {
+    font-size: clamp(1rem, 3.8vw, 2.2rem); /* Ép chữ thu nhỏ lại linh hoạt */
+    white-space: nowrap;                   /* Vẫn giữ trên 1 hàng */
+    text-align: center;
+    margin-bottom: 30px;
+    color: var(--text-color);
+}
+
+h1 { font-size: 2rem; margin-bottom: 30px; color: var(--text-color); }
+
+/* --- NÚT BẤM 3D (Đã đổi sang Font Bubble Tiếng Việt) --- */
+.btn-3d {
+    font-family: 'Baloo 2', cursive; /* Áp dụng font tròn dễ thương */
+    font-size: 1.25rem; font-weight: 800; padding: 12px 35px;
+    border: none; border-radius: 50px; cursor: pointer;
+    transition: all 0.2s ease; text-transform: uppercase;
+    color: var(--text-color); position: relative; top: 0; margin: 10px;
+    letter-spacing: 0.5px;
+}
+.btn-yellow { background-color: var(--pastel-yellow); box-shadow: 0 8px 0 #e6dca3; }
+.btn-blue { background-color: var(--pastel-blue); box-shadow: 0 8px 0 #8ca5ae; }
+.btn-pink { background-color: var(--pastel-pink); box-shadow: 0 8px 0 #d9a8b4; }
+.btn-3d:active { top: 8px; box-shadow: 0 0px 0 transparent; }
+
+.btn-group { display: flex; gap: 20px; justify-content: center; flex-wrap: wrap; width: 100%; }
+
+/* --- TRANG TRÍ LƠ LỬNG TRANG 1 --- */
+.floating-decor { position: absolute; font-size: 3rem; animation: float 4s ease-in-out infinite; z-index: 2; }
+.balloon { top: 15%; left: 15%; animation-delay: 0s; }
+.star { top: 25%; right: 20%; animation-delay: 1s; }
+.heart { bottom: 20%; left: 25%; animation-delay: 2s; }
+.cloud { bottom: 25%; right: 15%; font-size: 4rem; animation-delay: 1.5s; }
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+}
+
+/* --- TRANG CÚC --- */
+.screen-cuc { background: #ff4757; z-index: 100; }
+.box-cuc { background: rgba(255, 255, 255, 0.9); }
+.text-cuc { font-size: clamp(2rem, 8vw, 4rem); color: #ff4757; margin-bottom: 30px; font-family: 'Baloo 2', cursive; }
+
+/* --- TRANG 3: SINH NHẬT & TÂM THƯ --- */
+.scrollable { overflow-y: auto; display: block; position: relative; height: 100vh; }
+
+.birthday-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 90px 20px 50px 20px; 
+    text-align: center;
+}
+
+/* ĐỔI FONT BUBBLE CHO DÒNG CHÚC MỪNG */
+.birthday-text {
+    font-family: 'Baloo 2', cursive; /* Font bong bóng cực xinh */
+    font-weight: 800;
+    font-size: clamp(2rem, 5vw, 3.8rem); 
+    white-space: nowrap; 
+    color: #ff6b81; 
+    margin-bottom: 70px;
+    letter-spacing: 1px;
+    text-shadow: 2px 2px 0px #fff, 4px 4px 5px rgba(0,0,0,0.1); /* Thêm hiệu ứng nổi nhẹ cho chữ */
+}
+
+/* GALLERY ẢNH HÀNG NGANG CHUYỂN ĐỘNG UỐN LƯỢN */
+.image-gallery {
+    display: flex;
+    flex-wrap: wrap; 
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    margin-bottom: 90px;
+    padding: 30px 0;
+}
+
+.polaroid img {
+    width: 200px;
+    height: 240px;
+    object-fit: cover;
+    background-color: #eee;
+}
+
+.polaroid {
+    background: white;
+    padding: 12px 12px 45px 12px;
+    box-shadow: 0 10px 25px var(--shadow-color);
+    border-radius: 4px;
+    transition: transform 0.3s ease, z-index 0.3s ease;
+    cursor: pointer;
+}
+
+.p-1 { transform: translateY(20px) rotate(-5deg); }
+.p-2 { transform: translateY(-20px) rotate(4deg); }
+.p-3 { transform: translateY(25px) rotate(-2deg); }
+.p-4 { transform: translateY(-15px) rotate(5deg); }
+.p-5 { transform: translateY(15px) rotate(-4deg); }
+
+.polaroid:hover {
+    transform: scale(1.1) translateY(0) rotate(0deg) !important;
+    z-index: 20;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.25);
+}
+
+/* KHU VỰC TÂM THƯ */
+.letter-section {
+    background: rgba(255, 255, 255, 0.9); padding: 50px;
+    border-radius: 30px; box-shadow: 0 10px 30px var(--shadow-color);
+    text-align: left; max-width: 900px; margin: 0 auto 100px auto; line-height: 2;
+}
+.letter-section h2 { 
+    font-family: 'Baloo 2', cursive; /* Tiêu đề tâm thư cũng dùng font cute */
+    font-size: 2.2rem; 
+    margin-bottom: 25px; 
+    color: #ff6b81; 
+}
+.letter-content { font-size: 1.3rem; color: #444; }
+#fireworks-container { position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none; }
